@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: 'https://sreenev.github.io/otms/',
+  base: '/otms/',
   server: {
     port: 5173,
     proxy: {
