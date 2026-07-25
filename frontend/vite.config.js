@@ -8,7 +8,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       "/api": {
-        target: "https://otms-bnva.onrender.com",
+        target: "https://otms-g0wy.onrender.com",
         changeOrigin: true,
       },
     },
